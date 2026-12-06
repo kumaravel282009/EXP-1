@@ -2,7 +2,7 @@
 
 | **Name:** |R.Kumaravel | **Reg. No.:** |26010407 |
 |---|---|---|---|
-| **Date:** |30| **Batch / Section:** | 2026-2030,slot no:260DJ166|
+| **Date:** |30-11-26| **Batch / Section:** |slot no:260DJ166|
 
 ---
 
